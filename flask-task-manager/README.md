@@ -1,5 +1,5 @@
 # Flask Task Manager
 
-Create, edit and delete tasks with Flask, Jinja and SQLite. Install the dependencies with `python -m pip install -r requirements.txt`, then run `python app.py` and open the local address it prints. The task list is shared on this local instance.
+A local Flask, Jinja and SQLite task list with create, edit and delete operations. Install `requirements.txt` and run `python task_manager.py` for local development.
 
 [Original license](LICENSE).

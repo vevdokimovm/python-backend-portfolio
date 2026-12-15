@@ -10,10 +10,7 @@ Sudoku() {
     std::cout << "Use digits 1 - 9, as empty character use 0.\nEnter your sudoku : \n" << std::endl;
     for (size_t i = 0; i < N; ++i)
         for (size_t j = 0; j < N; ++j)
-            if (!(std::cin >> field[i][j]) || field[i][j] < 0 || field[i][j] > 9) {
-                input_valid = false;
-                return;
-            }
+            std::cin >> field[i][j];
 }
 
 bool have_empty_spots(int & row, int & col) {
@@ -63,7 +60,6 @@ void output() {
 }
 
 
-bool input_valid = true;
 int field[N][N] = {};
 };
 
@@ -72,10 +68,6 @@ int main()
 {
     // Constructor fills sudoku
     Sudoku sudoku;
-    if (!sudoku.input_valid) {
-        std::cerr << "Expected 81 digits from 0 to 9.\n";
-        return 1;
-    }
 
     for (int i = 0; i < N; ++i)
         for (int j = 0; j < N; ++j)
@@ -95,7 +87,8 @@ int main()
         sudoku.output();
     }
     
-
+    std::cin.get();
+    std::cin.get();
     
     return 0;
 }

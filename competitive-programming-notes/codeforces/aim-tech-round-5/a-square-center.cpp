@@ -7,6 +7,7 @@ int main()
     int n = 0;
     int m = 0;
     cin >> n >> m;
+    char a[n][m] = {};
 
     int first_B_row = 0;
     int col = 0;

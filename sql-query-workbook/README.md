@@ -1,3 +1,3 @@
 # SQL Query Workbook
 
-A self-contained SQLite example with synthetic library data. Run `sqlite3 -header -column :memory: < library-demo.sql` to see a join and aggregation that also counts categories with zero loans.
+Browse the [archived course queries](coursework/) for DDL and SQL practice. They use their original schemas and dialects. The [separate SQLite demo](examples/library-demo.sql) uses synthetic library data and can be run with `sqlite3 -header -column :memory: < examples/library-demo.sql`.

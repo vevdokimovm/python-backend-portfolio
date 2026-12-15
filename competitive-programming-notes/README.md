@@ -1,3 +1,3 @@
 # Competitive Programming Notes
 
-Five early Codeforces practice solutions in C++ and Python. Each entry is standalone. The task statements belong to the contest platform and are omitted.
+Five early Codeforces practice files in C++ and Python. Browse [AIM Tech Round 5](codeforces/aim-tech-round-5/) and [Round 1](codeforces/round-1/). File names identify the problem letter and the behavior of the archived solution. The collection includes drafts.

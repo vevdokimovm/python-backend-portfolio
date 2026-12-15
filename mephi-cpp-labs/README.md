@@ -1,3 +1,3 @@
 # MEPhI C++ Labs
 
-Four university assignments on sorting and sequences, tree dictionaries and histograms, graph traversal, and tree and heap data structures. Each directory is an independent CMake project. For example, run `cmake -S sem3-lab3-cpp -B build` and `cmake --build build`. The original licenses are included with the assignments.
+Four university assignments: [sequences and sorting](sequences-and-sorting/), [tree dictionaries and histograms](tree-dictionaries-and-histograms/), [graph traversal](graph-traversal/), and [binary trees and heaps](binary-trees-and-heaps/). Each folder is an independent CMake project. For example, run `cmake -S graph-traversal -B build` and `cmake --build build`. License files are included alongside the original sources.

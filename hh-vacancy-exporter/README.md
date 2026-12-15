@@ -1,5 +1,5 @@
-# HH Vacancy Exporter
+# HeadHunter API Client
 
-HeadHunter API client with CSV export and support for missing or open-ended salary ranges. Install the dependencies, then run `python parser.py --query Python --output vacancies.csv`.
+An early Python script that requests vacancies from the HeadHunter API and prints selected fields. Install `requirements.txt` and run `python headhunter_api_client.py`.
 
 [Original license](LICENSE).

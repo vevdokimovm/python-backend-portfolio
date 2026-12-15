@@ -94,4 +94,4 @@ private:
 };
 
 
-#include "array-sequence-implementation.hpp"
+#include "ArraySequenceImplementation.hpp"

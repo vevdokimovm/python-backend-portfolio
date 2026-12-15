@@ -37,18 +37,16 @@ def add_task():
 # Редактирование задачи
 @app.route('/edit/<int:task_id>', methods=['POST'])
 def edit_task(task_id):
-    task = db.get_or_404(Task, task_id)
-    title = request.form.get('title', '').strip()
-    if title:
-        task.title = title
-        db.session.commit()
+    task = Task.query.get_or_404(task_id)
+    task.title = request.form.get('title')
+    db.session.commit()
     return redirect(url_for('index'))
 
 
 # Удаление задачи
 @app.route('/delete/<int:task_id>', methods=['POST'])
 def delete_task(task_id):
-    task = db.get_or_404(Task, task_id)
+    task = Task.query.get_or_404(task_id)
     db.session.delete(task)
     db.session.commit()
     return redirect(url_for('index'))
@@ -57,7 +55,7 @@ def delete_task(task_id):
 if __name__ == '__main__':
     with app.app_context():
         db.create_all()  # Создает базу данных, если её еще не существует
-    app.run()
+    app.run(debug=True)
 
 
 

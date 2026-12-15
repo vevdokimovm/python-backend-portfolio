@@ -1,4 +1,3 @@
-import os
 import sqlite3
 from aiogram import Bot, Dispatcher
 from aiogram.types import Message
@@ -6,7 +5,7 @@ from aiogram.filters import Command
 import asyncio
 
 # Создание бота и диспетчера
-TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
+TOKEN = "<TOKEN>"
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 

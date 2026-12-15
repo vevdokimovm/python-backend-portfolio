@@ -1,3 +1,3 @@
 # Backend Architecture Labs
 
-A university lab on event sourcing with FastAPI. The app separates commands from queries and derives read models from events. From `lab5`, install `requirements.txt` and start it with `python -m uvicorn app.main:app`.
+FastAPI coursework on event sourcing. The [event sourcing lab](05-event-sourcing/) has separate command and query routers and derives read models from events. From that directory, install `requirements.txt` and run `python -m uvicorn app.main:app`.

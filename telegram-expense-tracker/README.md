@@ -1,5 +1,5 @@
 # Telegram Expense Tracker
 
-An aiogram bot that stores income and expenses in SQLite. Install the dependencies, set `TELEGRAM_BOT_TOKEN` to your own test bot token, and run `python bot_with_database.py`.
+An aiogram bot that stores income and expenses in SQLite. The archived Python file contains a placeholder where a development copy needs its own test token.
 
 [Original license](LICENSE).

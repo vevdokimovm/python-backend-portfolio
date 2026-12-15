@@ -1,14 +1,14 @@
 # Backend Portfolio
 
-Selected projects by Vasilii Evdokimov.
+Selected projects and coursework by Vasilii Evdokimov. Archived source files retain their original contents. The directory names and README files provide context for browsing.
 
-- [Flask Task Manager](flask-task-manager/)
-- [HH Vacancy Exporter](hh-vacancy-exporter/)
-- [Telegram Expense Tracker](telegram-expense-tracker/)
-- [Python Math Games](python-math-games/)
-- [MEPhI C++ Labs](mephi-cpp-labs/)
-- [Sudoku Backtracking](sudoku-backtracking/)
-- [Competitive Programming Notes](competitive-programming-notes/)
-- [Python Backend Coursework](python-backend-coursework/)
-- [SQL Query Workbook](sql-query-workbook/)
 - [Backend Architecture Labs](backend-architecture-labs/)
+- [Competitive Programming Notes](competitive-programming-notes/)
+- [Flask Task Manager](flask-task-manager/)
+- [HeadHunter API Client](hh-vacancy-exporter/)
+- [MEPhI C++ Labs](mephi-cpp-labs/)
+- [Python Backend Coursework](python-backend-coursework/)
+- [Python Math Games](python-math-games/)
+- [SQL Query Workbook](sql-query-workbook/)
+- [Sudoku Backtracking](sudoku-backtracking/)
+- [Telegram Expense Tracker](telegram-expense-tracker/)

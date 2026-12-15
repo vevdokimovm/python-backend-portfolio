@@ -1,5 +1,5 @@
 #pragma once
-#include "my-sorts.hpp"
+#include "my_sorts.hpp"
 #include <cassert>
 
 int compare_int_for_sorts(int a, int b) {   // ��������� �����

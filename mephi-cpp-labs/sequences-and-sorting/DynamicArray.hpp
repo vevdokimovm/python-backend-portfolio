@@ -98,4 +98,4 @@ private:
     T *data_;
 };
 
-#include "dynamic-array-implementation.hpp"
+#include "DynamicArrayImplementation.hpp"
