@@ -14,5 +14,3 @@ Ten selected projects and coursework collections by Vasilii Evdokimov. Each proj
 | [Sudoku Backtracking](https://github.com/vevdokimovm/sudoku-backtracking) | C++ solver and sample board |
 | [Competitive Programming](https://github.com/vevdokimovm/competitive-programming-notes) | 29 selected Codeforces, LeetCode and CodeSignal practice files |
 | [Python Math Games](https://github.com/vevdokimovm/python-math-games) | Two terminal games using the Python standard library |
-
-[Role-specific resumes](https://vevdokimovm.github.io/)
